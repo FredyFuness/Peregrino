@@ -1,10 +1,15 @@
 import os
 from fastapi import FastAPI, Query
+from fastapi.responses import JSONResponse
+
+class UTF8JSONResponse(JSONResponse):
+    media_type = 'application/json; charset=utf-8'
+
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 from .data import CHURCHES
 
-app = FastAPI(title="Peregrino API", version="0.1.0", description="Directorio católico gratuito; datos sin verificar no se publican como horarios.")
+app = FastAPI(default_response_class=UTF8JSONResponse, title="Peregrino API", version="0.1.0", description="Directorio católico gratuito; datos sin verificar no se publican como horarios.")
 app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"] + [s.strip() for s in os.getenv("CORS_ORIGINS", "").split(",") if s.strip()], allow_credentials=False, allow_methods=["GET"], allow_headers=["*"])
 
 class Church(BaseModel):
