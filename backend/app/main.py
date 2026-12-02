@@ -1,10 +1,11 @@
+import os
 from fastapi import FastAPI, Query
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 from .data import CHURCHES
 
 app = FastAPI(title="Peregrino API", version="0.1.0", description="Directorio católico gratuito; datos sin verificar no se publican como horarios.")
-app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"], allow_credentials=False, allow_methods=["GET"], allow_headers=["*"])
+app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"] + [s.strip() for s in os.getenv("CORS_ORIGINS", "").split(",") if s.strip()], allow_credentials=False, allow_methods=["GET"], allow_headers=["*"])
 
 class Church(BaseModel):
     id: int
