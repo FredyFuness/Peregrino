@@ -32,3 +32,7 @@
 .spiritual-back{display:inline-block;margin-bottom:20px}
 @media(max-width:700px){.spiritual{padding:28px 18px 48px}.spiritual-tile{padding:15px}.spiritual .result{padding:16px}.spiritual-grid{gap:10px}}
 @media(max-width:350px){.spiritual-grid{grid-template-columns:1fr}}
+
+.spiritual .result[hidden]{display:none}
+.spiritual .devotions{min-width:0}
+.spiritual .primary-link{max-width:100%;white-space:normal}
