@@ -36,3 +36,22 @@
 .spiritual .result[hidden]{display:none}
 .spiritual .devotions{min-width:0}
 .spiritual .primary-link{max-width:100%;white-space:normal}
+
+:root[data-liturgical=purple]{--gold:#76509b;--button:#67418c;--button-text:#fff}
+:root[data-liturgical=green]{--gold:#34704d;--button:#28603e;--button-text:#fff}
+:root[data-liturgical=red]{--gold:#a52e3e;--button:#a52e3e;--button-text:#fff}
+:root[data-liturgical=rose]{--gold:#a04d76;--button:#914368;--button-text:#fff}
+:root[data-liturgical=white]{--gold:#806021;--button:#806021;--button-text:#fff}
+:root[data-theme=dark][data-liturgical=purple]{--gold:#c5a7ed;--button:#c5a7ed;--button-text:#102b4e}
+:root[data-theme=dark][data-liturgical=green]{--gold:#9bd5aa;--button:#9bd5aa;--button-text:#102b4e}
+:root[data-theme=dark][data-liturgical=red]{--gold:#ff9da5;--button:#ff9da5;--button-text:#102b4e}
+:root[data-theme=dark][data-liturgical=rose]{--gold:#efb3d0;--button:#efb3d0;--button-text:#102b4e}
+:root[data-theme=dark][data-liturgical=white]{--gold:#f4e5b9;--button:#f4e5b9;--button-text:#102b4e}
+.appearance-settings{max-width:1104px;margin:12px auto;padding:0 20px;color:var(--text)}
+.appearance-settings summary{cursor:pointer;min-height:44px;display:list-item;width:fit-content;padding:12px 0}
+.appearance-panel{display:grid;gap:14px;padding:16px;background:var(--surface);border:1px solid var(--border);border-radius:14px}
+.appearance-panel label{display:flex;align-items:center;gap:12px;min-height:44px}
+.appearance-panel input{width:22px;height:22px;accent-color:var(--button);flex:none}
+.appearance-panel small{color:var(--muted)}
+.festive-banner{text-align:center;padding:12px 20px;border-block:1px solid var(--border);color:var(--gold);font-weight:650}
+.festive-banner span{margin:0 10px}
