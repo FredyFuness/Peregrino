@@ -55,3 +55,9 @@
 .appearance-panel small{color:var(--muted)}
 .festive-banner{text-align:center;padding:12px 20px;border-block:1px solid var(--border);color:var(--gold);font-weight:650}
 .festive-banner span{margin:0 10px}
+
+.festive-scene{max-width:1104px;margin:8px auto 0;padding:12px 24px;display:flex;align-items:center;justify-content:center;gap:32px;background:var(--surface);border-block:1px solid var(--border);color:var(--text)}
+.festive-scene svg{width:min(340px,100%);height:auto;flex-shrink:0}
+.festive-scene strong{display:block;font-family:Georgia,serif;font-size:clamp(22px,4vw,32px);color:var(--gold)}
+.festive-scene small{display:block;margin-top:6px;color:var(--muted);font-size:14px}
+@media(max-width:700px){.festive-scene{flex-direction:column;gap:6px;text-align:center;padding:8px 18px 16px}.festive-scene svg{width:min(280px,100%)}.festive-scene+.hero{padding-top:32px}}
