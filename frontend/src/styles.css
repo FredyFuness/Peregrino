@@ -10,3 +10,25 @@
 .results .result > div { min-width: 0; overflow-wrap: anywhere; }
 
 .directory-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.75rem;margin:1rem 0 2rem}.directory-filters label{display:grid;gap:.3rem;font-size:.85rem}.directory-filters select,.directory-filters input,.directory-filters button{font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:8px;padding:.65rem;min-width:0;min-height:44px}.directory-filters option{color:#172033;background:#fff}
+
+/* Spiritual reading layouts are independent of directory result cards. */
+.spiritual{max-width:900px;min-width:0;overflow-wrap:break-word}
+.spiritual .result,.spiritual .result p{display:block;min-width:0}
+.spiritual .result{margin:0 0 16px;padding:clamp(16px,4vw,28px)}
+.spiritual .result p{font-size:1rem;line-height:1.7;margin:12px 0}
+.spiritual h2{font-size:clamp(25px,5vw,36px);line-height:1.2}
+.spiritual h3{font-size:1.1rem;margin:20px 0 10px}
+.spiritual ul,.spiritual ol{padding-inline-start:1.5rem;line-height:1.7}
+.spiritual summary{cursor:pointer;font-weight:650;min-height:44px;padding:10px 0}
+.spiritual details[open]>summary{margin-bottom:8px}
+.spiritual a:not(.primary-link):not(.spiritual-tile){text-decoration:underline;text-underline-offset:3px}
+.spiritual-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:24px 0}
+.spiritual-tile{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:20px;border:1px solid var(--border);border-radius:16px;background:var(--surface);min-width:0}
+.spiritual-tile svg{color:var(--gold)}
+.spiritual-tile span{font-size:.875rem;color:var(--muted);line-height:1.5}
+.rosary-days{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:8px;margin:16px 0}
+.rosary-days button{min-height:48px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text);padding:8px}
+.rosary-days button[aria-pressed=true]{background:var(--button);color:var(--button-text)}
+.spiritual-back{display:inline-block;margin-bottom:20px}
+@media(max-width:700px){.spiritual{padding:28px 18px 48px}.spiritual-tile{padding:15px}.spiritual .result{padding:16px}.spiritual-grid{gap:10px}}
+@media(max-width:350px){.spiritual-grid{grid-template-columns:1fr}}
