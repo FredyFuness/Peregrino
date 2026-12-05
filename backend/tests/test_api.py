@@ -8,10 +8,16 @@ def test_health():
     assert response.status_code == 200
     assert response.json()["status"] == "ok"
 
-def test_san_miguel_directory():
-    response = client.get("/api/v1/churches?search=San%20Miguel")
+def test_search_matches_church_name_city_or_department():
+    response = client.get("/api/v1/churches", params={"search": "San Miguel"})
     assert response.status_code == 200
-    assert len(response.json()) == 22
+    results = {
+        (church["name"], church["city"], church["department"])
+        for church in response.json()
+    }
+    assert ("Catedral Basílica Reina de la Paz", "San Miguel", "San Miguel") in results
+    assert ("Parroquia San Miguel Arcángel", "Ilobasco", "Cabañas") in results
+    assert ("Parroquia Santiago Apóstol", "Chalchuapa", "Santa Ana") not in results
 
 def test_sagrada_familia_schedule():
     churches = client.get("/api/v1/churches?search=Sagrada%20Familia").json()
