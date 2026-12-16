@@ -1,6 +1,6 @@
 # Fuentes y verificación de datos
 
-## Directorio inicial de San Miguel
+## Historial del directorio inicial de San Miguel
 
 - https://diocesisdesanmiguelsv.org/vicaria-reina-de-la-paz/
 - https://diocesisdesanmiguelsv.org/vicaria-san-miguel-arcangel/
@@ -35,3 +35,14 @@ Usar publicaciones de cuentas parroquiales identificables, preferiblemente recie
 ### Revisión de Facebook
 
 La búsqueda pública de publicaciones con horarios para otras parroquias de San Miguel no permitió obtener suficientes horarios recurrentes atribuibles con certeza a cada templo. Se mantienen pendientes, en vez de copiar horarios de parroquias homónimas de San Salvador.
+
+
+## Revisión nacional del 16 de diciembre de 2026
+
+Cada ficha conserva su identificador. Las dos copias del catálogo contienen las mismas fuentes. La fecha de consulta pertenece al campo verificado y una página sin fecha de publicación la conserva desconocida. Las referencias comunitarias anteriores permanecen en el historial de Git. Las vistas públicas exigen evidencia documental del servicio.
+
+La diócesis de Santiago de María aporta parroquias de Usulután y San Miguel. Las fichas preexistentes se conciliaron por nombre, distrito y advocación, incluidas las variantes de títulos catedralicios. La confirmación del templo no certifica horarios, teléfonos actuales ni acceso nocturno. Solo se incorporó un par de coordenadas procedente de una ruta enlazada por la parroquia San Juan de la Cruz. Las demás búsquedas en Maps están etiquetadas como búsquedas.
+
+La web vigente de San Benito difiere de un boletín de 2023 en las confesiones de lunes y sábado. Se tomó el horario actual del sitio parroquial. En los Heraldos se usaron los bloques con sede identificada. La misa del primer sábado de Apopa se distingue de las recurrentes semanales. La ficha temporal de Nochebuena reproduce la hora del título del anuncio escolar y advierte la discrepancia con el campo «todo el día». No se extrapolaron misas de Semana Santa.
+
+Para actualizar: cambiar el JSON canónico con la fuente original, tipo de servicio, descripción y fecha real de revisión. Usar valid_from y valid_until para eventos temporales. Comprobar identidad territorial y publicar a través de una PR revisada. No importar horarios de redes automáticamente.

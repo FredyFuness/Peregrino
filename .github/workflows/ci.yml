@@ -3,7 +3,7 @@ on:
   push:
     branches: [main, feat/foundation-phase-1]
   pull_request:
-    branches: [main]
+    branches: [main, feat/foundation-phase-1]
 jobs:
   frontend:
     runs-on: ubuntu-latest
@@ -12,7 +12,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm install
+      - run: npm ci
         working-directory: frontend
       - run: npm test
         working-directory: frontend
@@ -29,3 +29,27 @@ jobs:
         working-directory: backend
       - run: python -m pytest -q
         working-directory: backend
+  browsers:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci && npm run build
+        working-directory: frontend
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.62.0
+      - run: python -m playwright install --with-deps ${{ matrix.engine }}
+      - run: python scripts/browser_checks.py --engine ${{ matrix.engine }} --evidence evidence
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: capturas-${{ matrix.engine }}
+          path: evidence/

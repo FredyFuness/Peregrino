@@ -19,19 +19,30 @@ def test_search_matches_church_name_city_or_department():
     assert ("Parroquia San Miguel Arcángel", "Ilobasco", "Cabañas") in results
     assert ("Parroquia Santiago Apóstol", "Chalchuapa", "Santa Ana") not in results
 
-def test_sagrada_familia_schedule():
-    churches = client.get("/api/v1/churches?search=Sagrada%20Familia").json()
-    assert len(churches) == 1
-    assert churches[0]["schedule_status"] == "community_reported"
-    assert churches[0]["masses"][1]["times"] == ["06:00", "10:00", "18:00"]
+def test_unconfirmed_schedules_are_not_published():
+    rows = client.get("/api/v1/churches").json()
+    for row in rows:
+        if row["id"] in {1, 2}:
+            assert not row["masses"] and not row["unconfirmed_masses"]
+            assert row["schedule_status"] == "pending"
 
-def test_cathedral_reported_schedule():
-    churches = client.get("/api/v1/churches?search=Catedral").json()
-    assert churches[0]["schedule_status"] == "community_reported"
-    assert churches[0]["masses"][0]["times"] == ["05:30"]
-    assert churches[0]["masses"][1]["times"] == ["05:30", "08:30", "17:00"]
-    assert "16:00" in churches[0]["unconfirmed_masses"][0]["times"]
-    assert len(churches[0]["opening_hours"]) == 6
+
+def test_documented_services_and_filters():
+    for kind in ("misa", "confesion", "adoracion"):
+        rows = client.get("/api/v1/churches", params={"tipo": kind}).json()
+        assert rows
+        assert all(any(s["kind"] == kind and s["source_url"] and s["verified_at"]
+                       for s in row["services"]) for row in rows)
+    assert client.get("/api/v1/churches?tipo=otro").status_code == 422
+    assert client.get("/api/v1/churches?search=ilobasco&tipo=confesion").json() == []
+
+
+def test_cors():
+    for origin, allowed in [("https://peregrino.fredyalexanderfunesortiz7.workers.dev", True),
+                            ("https://example.com", False)]:
+        resp = client.get("/health", headers={"Origin": origin})
+        assert (resp.headers.get("access-control-allow-origin") == origin) == allowed
+
 
 def test_search_validation():
     assert client.get("/api/v1/churches?search=" + "x" * 121).status_code == 422
