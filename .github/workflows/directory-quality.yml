@@ -1,0 +1,35 @@
+name: Calidad del directorio
+on:
+  pull_request:
+  push:
+    branches: [main, feat/foundation-phase-1]
+  schedule:
+    - cron: '0 14 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s scripts -p 'test_quality.py'
+      - name: Validar datos y respaldo
+        run: python scripts/quality.py --report directory-quality.json
+      - name: Revisar enlaces públicos
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: python scripts/quality.py --links --report directory-quality.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: directory-quality
+          path: directory-quality.json
+          retention-days: 30
