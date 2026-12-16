@@ -27,11 +27,12 @@
     "schedule_status": "pending",
     "schedule_note": null,
     "chapel": false,
-    "source_url": "https://www.facebook.com/100064638014323/posts/horarios-de-misas-en-catedral-bas%C3%ADlica/479692503615641/",
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-reina-de-la-paz/",
     "masses": [],
     "unconfirmed_masses": [],
     "opening_hours": [],
-    "services": []
+    "services": [],
+    "verified_at": "2026-12-16"
   },
   {
     "id": 3,
@@ -356,7 +357,7 @@
     "unconfirmed_masses": [],
     "opening_hours": [],
     "diocese": "Diócesis de San Miguel",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -376,7 +377,7 @@
     "unconfirmed_masses": [],
     "opening_hours": [],
     "diocese": "Diócesis de San Miguel",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -397,7 +398,7 @@
     "opening_hours": [],
     "diocese": "Diócesis de Santa Ana",
     "municipality": "Ahuachapán Centro",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -418,7 +419,7 @@
     "opening_hours": [],
     "diocese": "Diócesis de Santa Ana",
     "municipality": "Ahuachapán Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -439,7 +440,7 @@
     "opening_hours": [],
     "diocese": "Diócesis de Santa Ana",
     "municipality": "Santa Ana Oeste",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -460,7 +461,7 @@
     "opening_hours": [],
     "diocese": "Diócesis de Santa Ana",
     "municipality": "Santa Ana Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -481,7 +482,7 @@
     "opening_hours": [],
     "diocese": "Arquidiócesis de San Salvador",
     "municipality": "San Salvador Centro",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -502,7 +503,7 @@
     "opening_hours": [],
     "diocese": "Arquidiócesis de San Salvador",
     "municipality": "San Salvador Centro",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -540,7 +541,7 @@
     "opening_hours": [],
     "diocese": "Arquidiócesis de San Salvador",
     "municipality": "Cuscatlán Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "website": "https://parroquiasantaluciasuchitoto.org/",
     "verified_at": "2026-12-16"
   },
@@ -562,7 +563,7 @@
     "opening_hours": [],
     "diocese": "Diócesis de San Vicente",
     "municipality": "Cabañas Oeste",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -583,7 +584,7 @@
     "opening_hours": [],
     "diocese": "Diócesis de Chalatenango",
     "municipality": "Chalatenango Sur",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -594,18 +595,224 @@
     "address": null,
     "phone": null,
     "verified": false,
-    "schedule_status": "pending",
+    "schedule_status": "documented",
     "schedule_note": null,
     "chapel": false,
-    "source_url": "https://www.ccahuachapan.com/iglesias-de-el-salvador/",
-    "masses": [],
-    "services": [],
+    "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+    "masses": [
+      {
+        "days": "lunes",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "days": "martes",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "days": "miércoles",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "days": "jueves",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "days": "viernes",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "days": "sábado",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "days": "domingo",
+        "times": [
+          "08:00",
+          "10:00",
+          "12:00",
+          "17:00"
+        ]
+      }
+    ],
+    "services": [
+      {
+        "kind": "misa",
+        "description": "Lunes · 06:30, 12:00, 17:00.",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "lunes",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Lunes · 06:30–07:00, 11:00–12:00 y 16:30–17:30",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "lunes"
+      },
+      {
+        "kind": "misa",
+        "description": "Martes · 06:30, 12:00, 17:00.",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "martes",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Martes · 06:30–07:00, 11:00–12:00 y 16:30–17:30",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "martes"
+      },
+      {
+        "kind": "misa",
+        "description": "Miércoles · 06:30, 12:00, 17:00.",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "miércoles",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Miércoles · 06:30–07:00, 11:00–12:00 y 16:30–17:30",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "miércoles"
+      },
+      {
+        "kind": "misa",
+        "description": "Jueves · 06:30, 12:00, 17:00.",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "jueves",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Jueves · 06:30–07:00, 11:00–12:00 y 16:30–17:30",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "jueves"
+      },
+      {
+        "kind": "misa",
+        "description": "Viernes · 06:30, 12:00, 17:00.",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "viernes",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Viernes · 06:30–07:00, 11:00–12:00 y 16:30–17:30",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "viernes"
+      },
+      {
+        "kind": "misa",
+        "description": "Sábado · 06:30, 12:00, 17:00.",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "sábado",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Sábado · 06:30–07:00, 11:00–12:00 y 16:30–17:30",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "sábado"
+      },
+      {
+        "kind": "misa",
+        "description": "Domingo · 08:00, 10:00, 12:00, 17:00. También se anuncia misa en la cripta a las 10:00.",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "domingo",
+        "times": [
+          "08:00",
+          "10:00",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Domingo · 08:00–09:30, 10:00–12:30 y 16:30–17:00",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "domingo"
+      },
+      {
+        "kind": "apertura",
+        "description": "Domingo a viernes 06:00–17:45. Sábado 06:00–13:00 y 16:00–17:45.",
+        "verified_at": "2026-12-16",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios"
+      },
+      {
+        "kind": "adoracion",
+        "description": "Jueves a las 17:00, Santa Misa y Hora Santa.",
+        "verified_at": "2026-12-16",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios"
+      }
+    ],
     "unconfirmed_masses": [],
     "opening_hours": [],
     "diocese": "Arquidiócesis de San Salvador",
     "municipality": "San Salvador Centro",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
-    "verified_at": "2026-12-16"
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16",
+    "website": "https://www.catedralmetropolitanadess.com/horarios"
   },
   {
     "id": 34,
@@ -625,7 +832,7 @@
     "opening_hours": [],
     "diocese": "Arquidiócesis de San Salvador",
     "municipality": "San Salvador Centro",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -646,7 +853,7 @@
     "opening_hours": [],
     "diocese": "Diócesis de Santa Ana",
     "municipality": "Santa Ana Centro",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -684,7 +891,7 @@
     "opening_hours": [],
     "diocese": "Diócesis de Sonsonate",
     "municipality": "Sonsonate Centro",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -705,7 +912,7 @@
     "opening_hours": [],
     "diocese": "Diócesis de Zacatecoluca",
     "municipality": "La Paz Este",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -726,7 +933,7 @@
     "opening_hours": [],
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -747,7 +954,7 @@
     "opening_hours": [],
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -768,7 +975,7 @@
     "opening_hours": [],
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Este",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -890,7 +1097,7 @@
     "unconfirmed_masses": [],
     "opening_hours": [],
     "diocese": "Diócesis de San Miguel",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -910,7 +1117,7 @@
     "unconfirmed_masses": [],
     "opening_hours": [],
     "diocese": "Diócesis de San Miguel",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -930,7 +1137,7 @@
     "unconfirmed_masses": [],
     "opening_hours": [],
     "diocese": "Diócesis de San Miguel",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -951,7 +1158,7 @@
     "opening_hours": [],
     "diocese": "Diócesis de San Miguel",
     "municipality": "La Unión Sur",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -1006,7 +1213,7 @@
     "opening_hours": [],
     "diocese": "Arquidiócesis de San Salvador",
     "municipality": "San Salvador Este",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -1044,7 +1251,7 @@
     "opening_hours": [],
     "diocese": "Arquidiócesis de San Salvador",
     "municipality": "La Libertad Costa",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -1065,7 +1272,7 @@
     "opening_hours": [],
     "diocese": "Arquidiócesis de San Salvador",
     "municipality": "La Libertad Costa",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -1100,7 +1307,7 @@
     "opening_hours": [],
     "diocese": "Arquidiócesis de San Salvador",
     "municipality": "La Libertad Este",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -1172,7 +1379,7 @@
     "opening_hours": [],
     "diocese": "Diócesis de San Vicente",
     "municipality": "San Vicente Sur",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -1307,7 +1514,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "phone": "+503 2628-1047",
     "verified_at": "2026-12-16"
   },
@@ -1324,7 +1531,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "phone": "+503 2645-7281",
     "verified_at": "2026-12-16"
   },
@@ -1341,7 +1548,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "address": "Cantón Montañita",
     "verified_at": "2026-12-16"
   },
@@ -1358,7 +1565,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Este",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "phone": "+503 2615-2006",
     "verified_at": "2026-12-16"
   },
@@ -1375,7 +1582,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Este",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "phone": "+503 2627-8134",
     "verified_at": "2026-12-16"
   },
@@ -1392,7 +1599,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "address": "Casa parroquial, Barrio El Centro, Avenida Manuel Enrique Araujo",
     "phone": "+503 2628-1009",
     "verified_at": "2026-12-16"
@@ -1410,7 +1617,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "San Miguel Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "address": "Barrio El Centro, Casa Parroquial",
     "phone": "+503 2626-7777",
     "verified_at": "2026-12-16"
@@ -1428,7 +1635,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "address": "Barrio El Centro",
     "phone": "+503 2665-2901",
     "verified_at": "2026-12-16"
@@ -1446,7 +1653,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "address": "3ra, Calle Ote. B° El Centro",
     "phone": "+503 2628-0721",
     "verified_at": "2026-12-16"
@@ -1464,7 +1671,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "phone": "+503 2624-7984",
     "verified_at": "2026-12-16"
   },
@@ -1481,7 +1688,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "address": "Casa Parroquial, Calle principal de Estanzuelas",
     "phone": "+503 2627-4108",
     "verified_at": "2026-12-16"
@@ -1499,7 +1706,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "phone": "+503 2628-2328",
     "verified_at": "2026-12-16"
   },
@@ -1516,7 +1723,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Este",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "address": "Barrio La Parroquia, Calle Francisco Avendaño",
     "phone": "+503 2627-0207",
     "social_urls": [
@@ -1537,7 +1744,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Este",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "phone": "+503 2627-6023",
     "verified_at": "2026-12-16"
   },
@@ -1554,7 +1761,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Este",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "address": "5ª Avenida Sur, Barrio La Parroquia",
     "phone": "+503 2663-4174",
     "verified_at": "2026-12-16"
@@ -1572,7 +1779,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Este",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "address": "Barrio El Centro",
     "phone": "+503 2627-5036",
     "verified_at": "2026-12-16"
@@ -1590,7 +1797,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Este",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "address": "Caserío El Carrizal",
     "verified_at": "2026-12-16"
   },
@@ -1607,7 +1814,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Este",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -1623,7 +1830,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Este",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "address": "4ª Calle Oriente, Barrio La Parroquia",
     "verified_at": "2026-12-16"
   },
@@ -1640,7 +1847,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Este",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "address": "Barrio La Parroquia",
     "phone": "+503 2662-3081",
     "verified_at": "2026-12-16"
@@ -1658,7 +1865,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Este",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "address": "2º Pasaje No 62, Cantón El Molino",
     "phone": "+503 2624-7616",
     "verified_at": "2026-12-16"
@@ -1676,7 +1883,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Este",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "address": "Final Calle Grimaldi, Barrio El Molino",
     "phone": "+503 2624-2285",
     "social_urls": [
@@ -1697,7 +1904,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Oeste",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "address": "2° Av. Sur Rubén Torres Córdova #1, Casa Parroquial",
     "phone": "+503 2605-8236",
     "verified_at": "2026-12-16"
@@ -1715,7 +1922,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Oeste",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "phone": "+503 2633-7023",
     "verified_at": "2026-12-16"
   },
@@ -1732,7 +1939,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Oeste",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "phone": "+503 2628-1687",
     "verified_at": "2026-12-16"
   },
@@ -1749,7 +1956,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Oeste",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -1765,7 +1972,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "Usulután Este",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "address": "Cantón Las Trancas",
     "verified_at": "2026-12-16"
   },
@@ -1782,7 +1989,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "San Miguel Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "address": "Frente al Parque Municipal",
     "phone": "+503 2665-9051",
     "verified_at": "2026-12-16"
@@ -1800,7 +2007,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "San Miguel Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "phone": "+503 2682-0794",
     "verified_at": "2026-12-16"
   },
@@ -1817,7 +2024,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "San Miguel Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -1833,7 +2040,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "San Miguel Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "address": "Barrio Santa Lucía",
     "phone": "+503 2680-1635",
     "verified_at": "2026-12-16"
@@ -1851,7 +2058,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "San Miguel Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "phone": "+503 2680-0023",
     "verified_at": "2026-12-16"
   },
@@ -1868,7 +2075,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "San Miguel Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -1884,7 +2091,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "San Miguel Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "address": "Barrio El Centro, Carolina",
     "verified_at": "2026-12-16"
   },
@@ -1901,7 +2108,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "San Miguel Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "phone": "+503 2681-2346",
     "verified_at": "2026-12-16"
   },
@@ -1918,7 +2125,7 @@
     "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
     "diocese": "Diócesis de Santiago de María",
     "municipality": "San Miguel Norte",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "address": "Cantón San Cristóbal",
     "verified_at": "2026-12-16"
   },
@@ -1935,7 +2142,7 @@
     "source_url": "https://alcaldiailobasco.gob.sv/turismo/",
     "diocese": "Diócesis de San Vicente",
     "municipality": "Cabañas Oeste",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16"
   },
   {
@@ -1965,7 +2172,7 @@
     "source_url": "https://agapesv.com/micrositio-oratorio-divina-misericordia/",
     "diocese": "Diócesis de Sonsonate",
     "municipality": "Sonsonate Centro",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16",
     "phone": "+503 2429-8778",
     "address": "Km 63, carretera de San Salvador a Sonsonate."
@@ -2176,7 +2383,7 @@
     "source_url": "https://parroquiasjc.org/",
     "diocese": "Arquidiócesis de San Salvador",
     "municipality": "La Libertad Este",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16",
     "website": "https://parroquiasjc.org/",
     "phone": "+503 2242-7582",
@@ -2260,7 +2467,7 @@
     "source_url": "https://heraldos.sv/horarios-de-la-santa-misa/",
     "diocese": "Arquidiócesis de San Salvador",
     "municipality": "La Libertad Este",
-    "municipality_source_url": "https://www.diariooficial.gob.sv/seleccion/31037",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
     "verified_at": "2026-12-16",
     "website": "https://heraldos.sv/horarios-de-la-santa-misa/",
     "phone": "+503 2121-9292",
@@ -2574,7 +2781,12 @@
         "kind": "misa",
         "description": "Primer sábado del mes 10:00.",
         "verified_at": "2026-12-16",
-        "source_url": "https://heraldos.sv/horarios-de-la-santa-misa/"
+        "source_url": "https://heraldos.sv/horarios-de-la-santa-misa/",
+        "days": "sábado",
+        "times": [
+          "10:00"
+        ],
+        "week_of_month": 1
       }
     ],
     "masses": [
@@ -2781,5 +2993,189 @@
     "address": "Calle Principal, colonia Yanira",
     "phone": "2272-0870",
     "verified_at": "2026-12-16"
+  },
+  {
+    "id": 115,
+    "name": "Parroquia Nuestra Señora de los Ángeles",
+    "department": "Sonsonate",
+    "city": "Sonsonate",
+    "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+    "website": "https://parroquiaelangelsonsonate.org/horarios/",
+    "schedule_status": "documented",
+    "verified_at": "2026-12-16",
+    "masses": [
+      {
+        "days": "lunes",
+        "times": [
+          "06:00",
+          "18:00"
+        ]
+      },
+      {
+        "days": "martes",
+        "times": [
+          "06:00",
+          "18:00"
+        ]
+      },
+      {
+        "days": "miércoles",
+        "times": [
+          "06:00",
+          "18:00"
+        ]
+      },
+      {
+        "days": "jueves",
+        "times": [
+          "06:00",
+          "18:00"
+        ]
+      },
+      {
+        "days": "viernes",
+        "times": [
+          "06:00",
+          "15:00",
+          "18:00"
+        ]
+      },
+      {
+        "days": "domingo",
+        "times": [
+          "06:00",
+          "09:00",
+          "12:00",
+          "18:00"
+        ]
+      }
+    ],
+    "services": [
+      {
+        "kind": "misa",
+        "description": "Lunes · 06:00, 18:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "lunes",
+        "times": [
+          "06:00",
+          "18:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Lunes · 17:00–18:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "lunes"
+      },
+      {
+        "kind": "misa",
+        "description": "Martes · 06:00, 18:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "martes",
+        "times": [
+          "06:00",
+          "18:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Martes · 17:00–18:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "martes"
+      },
+      {
+        "kind": "misa",
+        "description": "Miércoles · 06:00, 18:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "miércoles",
+        "times": [
+          "06:00",
+          "18:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Miércoles · 17:00–18:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "miércoles"
+      },
+      {
+        "kind": "misa",
+        "description": "Jueves · 06:00, 18:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "jueves",
+        "times": [
+          "06:00",
+          "18:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Jueves · 17:00–18:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "jueves"
+      },
+      {
+        "kind": "misa",
+        "description": "Viernes · 06:00, 15:00, 18:00 (15:00, comunidad trinitaria).",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "viernes",
+        "times": [
+          "06:00",
+          "15:00",
+          "18:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Viernes · 17:00–18:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "viernes"
+      },
+      {
+        "kind": "confesion",
+        "description": "Sábado · 17:00–18:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "sábado"
+      },
+      {
+        "kind": "misa",
+        "description": "Domingo · 06:00, 09:00, 12:00, 18:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "domingo",
+        "times": [
+          "06:00",
+          "09:00",
+          "12:00",
+          "18:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Domingo · 09:00 durante misa. La página también menciona 07:00 en confesiones, hora que falta en su lista de misas; confirmar antes de acudir.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "domingo"
+      },
+      {
+        "kind": "adoracion",
+        "description": "Capilla de adoración de 07:00 a 19:00; días de apertura pendientes de confirmar. Hora Santa los jueves a las 16:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16"
+      }
+    ],
+    "diocese": "Diócesis de Sonsonate"
   }
 ]

@@ -6,7 +6,7 @@ type Service = {
   kind: 'misa' | 'confesion' | 'adoracion' | 'capilla' | 'apertura';
   description: string; source_url: string; verified_at: string;
   published_at?: string; days?: string; times?: string[];
-  valid_from?: string; valid_until?: string; corroborating_url?: string;
+  week_of_month?: number; valid_from?: string; valid_until?: string; corroborating_url?: string;
 };
 type Parish = {
   id: number; name: string; city: string; municipality?: string; department: string;
@@ -92,17 +92,20 @@ export default function Directory() {
   const value = (k:string)=>params.get(k)||'';
   const update = (changes: Record<string,string>) => {
     const next = new URLSearchParams(window.location.search);
+    if (!('hoy' in changes) && ('dia' in changes || 'tipo' in changes)) next.delete('hoy');
     for (const [k,v] of Object.entries(changes)) { if (v) next.set(k,v); else next.delete(k); }
     setParams(next,{replace:true}); setLimit(20);
   };
   const department=value('departamento'), district=value('distrito'), kind=value('tipo'), day=value('dia'), after=value('desde');
+  const todayOnly = value('hoy') === '1';
+  const effectiveDay = todayOnly ? localWeekday.format(new Date()) : day;
   const options = (values:string[])=>[...new Set(values)].sort((a,b)=>a.localeCompare(b,'es')).map(v=><option key={v}>{v}</option>);
   const filtered = rows.map(p=>({p,services:p.services.filter(s=>(!s.valid_until||s.valid_until>=date))}))
     .filter(({p,services})=>{
       if ((department && department!==p.department)||(district && district!==p.city)) return false;
       if (!normalize([p.name,p.city,p.municipality,p.department,p.address].join(' ')).includes(normalize(value('q').trim()))) return false;
-      if (!kind && !day && !after) return true;
-      return services.some(s=>(!kind || kind===s.kind) && (!day || ((!s.valid_from || s.valid_from<=date) && normalize(s.days||'')===normalize(day))) && (!after || s.times?.some(t=>t>=after)));
+      if (!kind && !effectiveDay && !after) return true;
+      return services.some(s=>(!kind || kind===s.kind) && (!effectiveDay || normalize(s.days||'')===normalize(effectiveDay)) && (!todayOnly || ((!s.valid_from || s.valid_from<=date) && (!s.week_of_month || Math.ceil(Number(date.slice(-2))/7)===s.week_of_month))) && (!after || s.times?.some(t=>t>=after)));
     });
   return <section className="section directory"><span className="eyebrow">DIRECTORIO</span><h1>Encuentra tu iglesia</h1>
     <form className="searchbar" onSubmit={e=>e.preventDefault()}><Search size={19}/><input aria-label="Buscar en el directorio" placeholder="Nombre, municipio o departamento" value={value('q')} onChange={e=>update({q:e.target.value})} maxLength={120}/><button>Buscar</button></form>
@@ -110,9 +113,9 @@ export default function Directory() {
       <label>Departamento<select aria-label="Departamento" value={department} onChange={e=>update({departamento:e.target.value,distrito:''})}><option value="">Todos</option>{options(rows.map(p=>p.department))}</select></label>
       <label>Distrito<select aria-label="Distrito" value={district} onChange={e=>update({distrito:e.target.value})}><option value="">Todos</option>{options(rows.filter(p=>!department||p.department===department).map(p=>p.city))}</select></label>
       <label>Servicio<select aria-label="Servicio" value={kind} onChange={e=>update({tipo:e.target.value,dia:'',desde:''})}><option value="">Todos</option>{(['misa','confesion','adoracion'] as const).map(k=><option key={k} value={k}>{labels[k]}</option>)}</select></label>
-      <label>Día de misa<select aria-label="Día de misa" value={day} onChange={e=>update({dia:e.target.value,tipo:'misa'})}><option value="">Cualquier día</option>{options(days)}</select></label>
+      <label>Día de misa<select aria-label="Día de misa" value={effectiveDay} onChange={e=>update({dia:e.target.value,tipo:'misa'})}><option value="">Cualquier día</option>{options(days)}</select></label>
       <label>Misas desde las<input type="time" value={after} onChange={e=>update({desde:e.target.value,tipo:'misa'})}/></label>
-      <button onClick={()=>update({tipo:'misa',dia:localWeekday.format(new Date()),desde:''})}>Misas de hoy</button>
+      <button onClick={()=>update({tipo:'misa',dia:localWeekday.format(new Date()),desde:'',hoy:'1'})}>Misas de hoy</button>
       <button onClick={()=>{setParams({});setLimit(20);}}>Limpiar filtros</button>
     </div>
     {error?<p role="alert">No pudimos cargar el directorio. Inténtalo más tarde.</p>:!rows.length?<p role="status">Cargando iglesias…</p>:<>

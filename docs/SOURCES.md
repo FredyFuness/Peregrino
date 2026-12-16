@@ -46,3 +46,5 @@ La diócesis de Santiago de María aporta parroquias de Usulután y San Miguel. 
 La web vigente de San Benito difiere de un boletín de 2023 en las confesiones de lunes y sábado. Se tomó el horario actual del sitio parroquial. En los Heraldos se usaron los bloques con sede identificada. La misa del primer sábado de Apopa se distingue de las recurrentes semanales. La ficha temporal de Nochebuena reproduce la hora del título del anuncio escolar y advierte la discrepancia con el campo «todo el día». No se extrapolaron misas de Semana Santa.
 
 Para actualizar: cambiar el JSON canónico con la fuente original, tipo de servicio, descripción y fecha real de revisión. Usar valid_from y valid_until para eventos temporales. Comprobar identidad territorial y publicar a través de una PR revisada. No importar horarios de redes automáticamente.
+
+La Catedral Metropolitana publica las tablas de misa y confesiones como dos imágenes. La parroquia Nuestra Señora de los Ángeles, Sonsonate, refiere una misa de las 07:00 en su sección de confesiones que no aparece en su lista dominical. Se conserva esa discrepancia en la ficha.
