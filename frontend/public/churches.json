@@ -1,0 +1,3181 @@
+[
+  {
+    "id": 1,
+    "name": "Parroquia La Sagrada Familia",
+    "city": "San Miguel",
+    "department": "San Miguel",
+    "address": "Colonia Belén, San Miguel, El Salvador",
+    "phone": "2661-4298",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": true,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-san-miguel-arcangel/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 2,
+    "name": "Catedral Basílica Reina de la Paz",
+    "city": "San Miguel",
+    "department": "San Miguel",
+    "address": "Barrio El Centro, San Miguel, El Salvador",
+    "phone": "2661-1979",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-reina-de-la-paz/",
+    "masses": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "services": [],
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 3,
+    "name": "Nuestra Señora del Rosario",
+    "city": "San Miguel",
+    "department": "San Miguel",
+    "address": "Barrio El Centro, San Miguel, El Salvador",
+    "phone": "2661-0807",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-reina-de-la-paz/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 4,
+    "name": "San Francisco de Asís",
+    "city": "San Miguel",
+    "department": "San Miguel",
+    "address": "Barrio El Centro, San Miguel, El Salvador",
+    "phone": "2661-0219",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-reina-de-la-paz/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 5,
+    "name": "Oratorio San José",
+    "city": "San Miguel",
+    "department": "San Miguel",
+    "address": "Barrio San Felipe, San Miguel, El Salvador",
+    "phone": "2661-1164",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-reina-de-la-paz/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 6,
+    "name": "Nuestra Señora de Guadalupe",
+    "city": "San Miguel",
+    "department": "San Miguel",
+    "address": "Colonia El Molino, San Miguel, El Salvador",
+    "phone": "2626-6466",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-reina-de-la-paz/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 7,
+    "name": "Santísima Trinidad",
+    "city": "San Miguel",
+    "department": "San Miguel",
+    "address": "Colonia Ciudad Pacífica, San Miguel, El Salvador",
+    "phone": "2670-1296",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-reina-de-la-paz/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 8,
+    "name": "Nuestra Señora de los Dolores",
+    "city": "San Miguel",
+    "department": "San Miguel",
+    "address": "Ciudad Toledo, San Miguel, El Salvador",
+    "phone": "2669-1244",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-reina-de-la-paz/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 9,
+    "name": "El Señor del Calvario",
+    "city": "San Miguel",
+    "department": "San Miguel",
+    "address": "Barrio El Calvario, San Miguel, El Salvador",
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-san-miguel-arcangel/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 10,
+    "name": "Inmaculada Concepción",
+    "city": "San Miguel",
+    "department": "San Miguel",
+    "address": "Colonia Carrillo, San Miguel, El Salvador",
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-san-miguel-arcangel/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 11,
+    "name": "San Miguel Arcángel",
+    "city": "San Miguel",
+    "department": "San Miguel",
+    "address": "Colonia El Tesoro, San Miguel, El Salvador",
+    "phone": "2667-4717",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-san-miguel-arcangel/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 12,
+    "name": "San Antonio de Padua",
+    "city": "San Miguel",
+    "department": "San Miguel",
+    "address": "Colonia Milagro de la Paz, San Miguel, El Salvador",
+    "phone": "2661-9463",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-san-miguel-arcangel/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 13,
+    "name": "San Nicolás",
+    "city": "San Miguel",
+    "department": "San Miguel",
+    "address": "Colonia Ciudad Jardín, San Miguel, El Salvador",
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-san-miguel-arcangel/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 14,
+    "name": "San Juan Bautista",
+    "city": "Chinameca",
+    "department": "San Miguel",
+    "address": "Chinameca, Chinameca, El Salvador",
+    "phone": "2665-0158",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-divino-salvador-del-mundo/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 15,
+    "name": "Nuestra Señora del Tránsito",
+    "city": "El Tránsito",
+    "department": "San Miguel",
+    "address": "El Tránsito, El Tránsito, El Salvador",
+    "phone": "2616-0073",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://eltransito.yolasite.com/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 16,
+    "name": "San Rafael Arcángel",
+    "city": "San Rafael Oriente",
+    "department": "San Miguel",
+    "address": "San Rafael Oriente, San Rafael Oriente, El Salvador",
+    "phone": "2619-4242",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-divino-salvador-del-mundo/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 17,
+    "name": "Nuestra Señora de Lourdes",
+    "city": "San Jorge",
+    "department": "San Miguel",
+    "address": "San Jorge, San Jorge, El Salvador",
+    "phone": "2605-9231",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-divino-salvador-del-mundo/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 18,
+    "name": "Nuestra Señora de Candelaria",
+    "city": "Moncagua",
+    "department": "San Miguel",
+    "address": "Moncagua, Moncagua, El Salvador",
+    "phone": "2618-6084",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-divino-salvador-del-mundo/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 19,
+    "name": "San Pío X",
+    "city": "Nueva Guadalupe",
+    "department": "San Miguel",
+    "address": "Nueva Guadalupe, Nueva Guadalupe, El Salvador",
+    "phone": "2613-0117",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-divino-salvador-del-mundo/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 20,
+    "name": "Inmaculada Concepción",
+    "city": "Quelepa",
+    "department": "San Miguel",
+    "address": "Quelepa, Quelepa, El Salvador",
+    "phone": "2660-5027",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-divino-salvador-del-mundo/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 21,
+    "name": "San Pedro Apóstol",
+    "city": "Uluazapa",
+    "department": "San Miguel",
+    "address": "Uluazapa, Uluazapa, El Salvador",
+    "phone": "+503 2619-1509",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-juan-pablo-ii/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Diócesis de San Miguel",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 22,
+    "name": "San Sebastián Mártir",
+    "city": "Comacarán",
+    "department": "San Miguel",
+    "address": "Comacarán, Comacarán, El Salvador",
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-juan-pablo-ii/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Diócesis de San Miguel",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 23,
+    "name": "Parroquia La Asunción",
+    "city": "Ahuachapán",
+    "department": "Ahuachapán",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://www.ccahuachapan.com/iglesias-de-el-salvador/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Diócesis de Santa Ana",
+    "municipality": "Ahuachapán Centro",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 24,
+    "name": "Parroquia Inmaculada Concepción de María",
+    "city": "Atiquizaya",
+    "department": "Ahuachapán",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://www.ccahuachapan.com/iglesias-de-el-salvador/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Diócesis de Santa Ana",
+    "municipality": "Ahuachapán Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 25,
+    "name": "Parroquia Santiago Apóstol",
+    "city": "Chalchuapa",
+    "department": "Santa Ana",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://www.ccahuachapan.com/iglesias-de-el-salvador/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Diócesis de Santa Ana",
+    "municipality": "Santa Ana Oeste",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 26,
+    "name": "Parroquia San Pedro Apóstol",
+    "city": "Metapán",
+    "department": "Santa Ana",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://www.ccahuachapan.com/iglesias-de-el-salvador/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Diócesis de Santa Ana",
+    "municipality": "Santa Ana Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 27,
+    "name": "Iglesia El Rosario",
+    "city": "San Salvador",
+    "department": "San Salvador",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://www.ccahuachapan.com/iglesias-de-el-salvador/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Arquidiócesis de San Salvador",
+    "municipality": "San Salvador Centro",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 28,
+    "name": "Parroquia El Calvario",
+    "city": "San Salvador",
+    "department": "San Salvador",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://www.ccahuachapan.com/iglesias-de-el-salvador/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Arquidiócesis de San Salvador",
+    "municipality": "San Salvador Centro",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 29,
+    "name": "Parroquia Nuestra Señora del Carmen",
+    "city": "Santa Tecla",
+    "department": "La Libertad",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://www.ccahuachapan.com/iglesias-de-el-salvador/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 30,
+    "name": "Parroquia Santa Lucía",
+    "city": "Suchitoto",
+    "department": "Cuscatlán",
+    "address": null,
+    "phone": "+503 2335-1049",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://parroquiasantaluciasuchitoto.org/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Arquidiócesis de San Salvador",
+    "municipality": "Cuscatlán Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "website": "https://parroquiasantaluciasuchitoto.org/",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 31,
+    "name": "Parroquia San Miguel Arcángel",
+    "city": "Ilobasco",
+    "department": "Cabañas",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://alcaldiailobasco.gob.sv/turismo/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Diócesis de San Vicente",
+    "municipality": "Cabañas Oeste",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 32,
+    "name": "Catedral San Juan Bautista",
+    "city": "Chalatenango",
+    "department": "Chalatenango",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/07/06/260706a.html",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Diócesis de Chalatenango",
+    "municipality": "Chalatenango Sur",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 33,
+    "name": "Catedral Metropolitana del Divino Salvador del Mundo",
+    "city": "San Salvador",
+    "department": "San Salvador",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "documented",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+    "masses": [
+      {
+        "days": "lunes",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "days": "martes",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "days": "miércoles",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "days": "jueves",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "days": "viernes",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "days": "sábado",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "days": "domingo",
+        "times": [
+          "08:00",
+          "10:00",
+          "12:00",
+          "17:00"
+        ]
+      }
+    ],
+    "services": [
+      {
+        "kind": "misa",
+        "description": "Lunes · 06:30, 12:00, 17:00.",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "lunes",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Lunes · 06:30–07:00, 11:00–12:00 y 16:30–17:30",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "lunes"
+      },
+      {
+        "kind": "misa",
+        "description": "Martes · 06:30, 12:00, 17:00.",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "martes",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Martes · 06:30–07:00, 11:00–12:00 y 16:30–17:30",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "martes"
+      },
+      {
+        "kind": "misa",
+        "description": "Miércoles · 06:30, 12:00, 17:00.",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "miércoles",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Miércoles · 06:30–07:00, 11:00–12:00 y 16:30–17:30",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "miércoles"
+      },
+      {
+        "kind": "misa",
+        "description": "Jueves · 06:30, 12:00, 17:00.",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "jueves",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Jueves · 06:30–07:00, 11:00–12:00 y 16:30–17:30",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "jueves"
+      },
+      {
+        "kind": "misa",
+        "description": "Viernes · 06:30, 12:00, 17:00.",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "viernes",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Viernes · 06:30–07:00, 11:00–12:00 y 16:30–17:30",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "viernes"
+      },
+      {
+        "kind": "misa",
+        "description": "Sábado · 06:30, 12:00, 17:00.",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "sábado",
+        "times": [
+          "06:30",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Sábado · 06:30–07:00, 11:00–12:00 y 16:30–17:30",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "sábado"
+      },
+      {
+        "kind": "misa",
+        "description": "Domingo · 08:00, 10:00, 12:00, 17:00. También se anuncia misa en la cripta a las 10:00.",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "domingo",
+        "times": [
+          "08:00",
+          "10:00",
+          "12:00",
+          "17:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Domingo · 08:00–09:30, 10:00–12:30 y 16:30–17:00",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios",
+        "verified_at": "2026-12-16",
+        "days": "domingo"
+      },
+      {
+        "kind": "apertura",
+        "description": "Domingo a viernes 06:00–17:45. Sábado 06:00–13:00 y 16:00–17:45.",
+        "verified_at": "2026-12-16",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios"
+      },
+      {
+        "kind": "adoracion",
+        "description": "Jueves a las 17:00, Santa Misa y Hora Santa.",
+        "verified_at": "2026-12-16",
+        "source_url": "https://www.catedralmetropolitanadess.com/horarios"
+      }
+    ],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Arquidiócesis de San Salvador",
+    "municipality": "San Salvador Centro",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16",
+    "website": "https://www.catedralmetropolitanadess.com/horarios"
+  },
+  {
+    "id": 34,
+    "name": "Basílica del Sagrado Corazón de Jesús",
+    "city": "San Salvador",
+    "department": "San Salvador",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://www.ccahuachapan.com/iglesias-de-el-salvador/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Arquidiócesis de San Salvador",
+    "municipality": "San Salvador Centro",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 35,
+    "name": "Catedral de Nuestra Señora de Santa Ana",
+    "city": "Santa Ana",
+    "department": "Santa Ana",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://www.ccahuachapan.com/iglesias-de-el-salvador/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Diócesis de Santa Ana",
+    "municipality": "Santa Ana Centro",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 36,
+    "name": "Catedral de San Vicente Abad",
+    "city": "San Vicente",
+    "department": "San Vicente",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://gcatholic.org/churches/data/cathSV",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 37,
+    "name": "Catedral Santísima Trinidad",
+    "city": "Sonsonate",
+    "department": "Sonsonate",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://elsalvador.travel/destination/sonsonate/es/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Diócesis de Sonsonate",
+    "municipality": "Sonsonate Centro",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 38,
+    "name": "Catedral de Nuestra Señora de los Pobres",
+    "city": "Zacatecoluca",
+    "department": "La Paz",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://iglesia.org.sv/nueva-era-para-la-diocesis-de-zacatecoluca-monsenor-ramiro-ernesto-landaverde-asume-el-baculo-episcopal/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Diócesis de Zacatecoluca",
+    "municipality": "La Paz Este",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 39,
+    "name": "Catedral Santiago Apóstol",
+    "city": "Santiago de María",
+    "department": "Usulután",
+    "address": "Avenida Monseñor Romero con Calle Bolívar, Santiago de María, El Salvador",
+    "phone": "+503 2663-1259",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 40,
+    "name": "Parroquia San Martín de Porres",
+    "city": "Santiago de María",
+    "department": "Usulután",
+    "address": "Av. Monseñor Romero número 38. Bo. El Calvario",
+    "phone": "+503 2663-0228",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 41,
+    "name": "Parroquia Inmaculada Concepción",
+    "city": "Tecapán",
+    "department": "Usulután",
+    "address": "Casa parroquial frente al parque, Barrio la Parroquia,",
+    "phone": "6965-5707",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Este",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 42,
+    "name": "Parroquia San Carlos Borromeo",
+    "city": "La Unión",
+    "department": "La Unión",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/rotacion-en-el-clero-de-la-diocesis-de-san-miguel-en-el-2025/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 43,
+    "name": "Parroquia Santiago Apóstol",
+    "city": "Conchagua",
+    "department": "La Unión",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/rotacion-en-el-clero-de-la-diocesis-de-san-miguel-en-el-2025/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 44,
+    "name": "Parroquia San Juan María Vianney",
+    "city": "Intipucá",
+    "department": "La Unión",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/rotacion-en-el-clero-de-la-diocesis-de-san-miguel-en-el-2025/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 45,
+    "name": "Parroquia Santiago Apóstol",
+    "city": "Lislique",
+    "department": "La Unión",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/rotacion-en-el-clero-de-la-diocesis-de-san-miguel-en-el-2025/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 46,
+    "name": "Parroquia San Alejo",
+    "city": "San Alejo",
+    "department": "La Unión",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/rotacion-en-el-clero-de-la-diocesis-de-san-miguel-en-el-2025/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 47,
+    "name": "Parroquia Nuestra Señora del Carmen",
+    "city": "El Carmen",
+    "department": "La Unión",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/rotacion-en-el-clero-de-la-diocesis-de-san-miguel-en-el-2025/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 48,
+    "name": "Parroquia San Pablo Apóstol",
+    "city": "Corinto",
+    "department": "Morazán",
+    "address": null,
+    "phone": "+503 2658-1214",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-juan-pablo-ii/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Diócesis de San Miguel",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 49,
+    "name": "Parroquia San Juan Bautista",
+    "city": "Sociedad",
+    "department": "Morazán",
+    "address": null,
+    "phone": "+503 2680-4608",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-juan-pablo-ii/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Diócesis de San Miguel",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 50,
+    "name": "Parroquia Santa Lucía",
+    "city": "El Divisadero",
+    "department": "Morazán",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-juan-pablo-ii/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Diócesis de San Miguel",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 51,
+    "name": "Parroquia San Francisco de Asís",
+    "city": "Yucuaiquín",
+    "department": "La Unión",
+    "address": null,
+    "phone": "+503 2680-2050",
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://diocesisdesanmiguelsv.org/vicaria-juan-pablo-ii/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Diócesis de San Miguel",
+    "municipality": "La Unión Sur",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 52,
+    "name": "Parroquia San Luis Gonzaga",
+    "city": "Apopa",
+    "department": "San Salvador",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://veph-caritas.org/pastoral-de-salud/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 53,
+    "name": "Parroquia San José Las Flores",
+    "city": "Tonacatepeque",
+    "department": "San Salvador",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://veph-caritas.org/pastoral-de-salud/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 54,
+    "name": "Parroquia San Daniel Comboni",
+    "city": "Ilopango",
+    "department": "San Salvador",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://veph-caritas.org/pastoral-de-salud/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Arquidiócesis de San Salvador",
+    "municipality": "San Salvador Este",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 55,
+    "name": "Parroquia San Antonio de Padua",
+    "city": "Panchimalco",
+    "department": "San Salvador",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://veph-caritas.org/pastoral-de-salud/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 56,
+    "name": "Parroquia Nuestra Señora de la Paz",
+    "city": "Tamanique",
+    "department": "La Libertad",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://veph-caritas.org/pastoral-de-salud/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Arquidiócesis de San Salvador",
+    "municipality": "La Libertad Costa",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 57,
+    "name": "Parroquia Santo Domingo de Guzmán",
+    "city": "Chiltiupán",
+    "department": "La Libertad",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://veph-caritas.org/pastoral-de-salud/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Arquidiócesis de San Salvador",
+    "municipality": "La Libertad Costa",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 58,
+    "name": "Parroquia Santa Elena",
+    "city": "Antiguo Cuscatlán",
+    "department": "La Libertad",
+    "address": "Complejo Parroquial Santa Elena, urbanización Santa Elena, colonia Madre Selva.",
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://parroquiasantaelenasv.com/",
+    "masses": [],
+    "services": [
+      {
+        "kind": "adoracion",
+        "description": "Capilla de adoración perpetua inaugurada el 12 de julio. Condiciones de acceso nocturno pendientes de confirmar.",
+        "source_url": "https://reginapacis.pl/en/inauguration-of-the-new-chapel-of-perpetual-adoration-in-el-salvador/",
+        "published_at": "2026-07-15",
+        "verified_at": "2026-12-16",
+        "open_24h": null,
+        "continuous_exposition": null,
+        "type": "adoracion_perpetua",
+        "location": "Complejo Parroquial Santa Elena, urbanización Santa Elena, colonia Madre Selva.",
+        "restrictions": null,
+        "corroborating_url": "https://centromedjugorje.org/noticias-medjugorje/actividades-realizadas-por-el-centro-medjugorje-el-salvador-julio-2026/"
+      }
+    ],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Arquidiócesis de San Salvador",
+    "municipality": "La Libertad Este",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 59,
+    "name": "Parroquia Nuestra Señora de la Asunción",
+    "city": "Izalco",
+    "department": "Sonsonate",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://caritas.sv/nuestro-trabajo/documentos/informes-de-labores/198-informe-de-labores-oficina-nacional-2021/file",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 60,
+    "name": "Parroquia San José Metalillo",
+    "city": "Acajutla",
+    "department": "Sonsonate",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://caritas.sv/nuestro-trabajo/documentos/informes-de-labores/198-informe-de-labores-oficina-nacional-2021/file",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 61,
+    "name": "Parroquia El Pilar",
+    "city": "Sonsonate",
+    "department": "Sonsonate",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://caritas.sv/nuestro-trabajo/documentos/informes-de-labores/198-informe-de-labores-oficina-nacional-2021/file",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 62,
+    "name": "Basílica de Nuestra Señora del Pilar",
+    "city": "San Vicente",
+    "department": "San Vicente",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://elsalvador.travel/esp/san-vicente/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": [],
+    "diocese": "Diócesis de San Vicente",
+    "municipality": "San Vicente Sur",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 63,
+    "name": "Iglesia de San Pedro Perulapán",
+    "city": "San Pedro Perulapán",
+    "department": "Cuscatlán",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://misadehoy.org/arquidiocesis/arquidiocesis-de-san-salvador/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 64,
+    "name": "Iglesia de San Rafael Cedros",
+    "city": "San Rafael Cedros",
+    "department": "Cuscatlán",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://misadehoy.org/arquidiocesis/arquidiocesis-de-san-salvador/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 65,
+    "name": "Iglesia de Santiago Apóstol",
+    "city": "Tenancingo",
+    "department": "Cuscatlán",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://misadehoy.org/arquidiocesis/arquidiocesis-de-san-salvador/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 66,
+    "name": "Iglesia María Auxiliadora",
+    "city": "Santa Tecla",
+    "department": "La Libertad",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://misadehoy.org/arquidiocesis/arquidiocesis-de-san-salvador/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 67,
+    "name": "Iglesia Nuestra Señora del Rosario",
+    "city": "Santa Tecla",
+    "department": "La Libertad",
+    "address": null,
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://misadehoy.org/arquidiocesis/arquidiocesis-de-san-salvador/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 68,
+    "name": "Iglesia de San Francisco de Asís",
+    "city": "San Francisco Gotera",
+    "department": "Morazán",
+    "address": "3ª Avenida Sur, San Francisco Gotera, El Salvador",
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://puntofe.com/iglesias-catolicas/el-salvador/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 69,
+    "name": "Iglesia de San Bartolomé Perulapía",
+    "city": "San Bartolomé Perulapía",
+    "department": "Cuscatlán",
+    "address": "Calle Independencia, San Bartolomé Perulapía, El Salvador",
+    "phone": null,
+    "verified": false,
+    "schedule_status": "pending",
+    "schedule_note": null,
+    "chapel": false,
+    "source_url": "https://puntofe.com/iglesias-catolicas/el-salvador/",
+    "masses": [],
+    "services": [],
+    "unconfirmed_masses": [],
+    "opening_hours": []
+  },
+  {
+    "id": 70,
+    "name": "Parroquia San Pedro Apóstol",
+    "city": "Alegría",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "phone": "+503 2628-1047",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 71,
+    "name": "Parroquia San José",
+    "city": "Berlín",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "phone": "+503 2645-7281",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 72,
+    "name": "Parroquia San José Obrero",
+    "city": "Alegría",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "address": "Cantón Montañita",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 73,
+    "name": "Parroquia Natividad Del Jesús",
+    "city": "California",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Este",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "phone": "+503 2615-2006",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 74,
+    "name": "Parroquia Inmaculada Concepcion",
+    "city": "Ozatlán",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Este",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "phone": "+503 2627-8134",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 75,
+    "name": "Parroquia San Simon Apostol",
+    "city": "Jucuapa",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "address": "Casa parroquial, Barrio El Centro, Avenida Manuel Enrique Araujo",
+    "phone": "+503 2628-1009",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 76,
+    "name": "Parroquia Santisima Trinidad",
+    "city": "Lolotique",
+    "department": "San Miguel",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "San Miguel Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "address": "Barrio El Centro, Casa Parroquial",
+    "phone": "+503 2626-7777",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 77,
+    "name": "Parroquia San Buenaventura",
+    "city": "San Buenaventura",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "address": "Barrio El Centro",
+    "phone": "+503 2665-2901",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 78,
+    "name": "Parroquia Divino Rostro De Jesus",
+    "city": "El Triunfo",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "address": "3ra, Calle Ote. B° El Centro",
+    "phone": "+503 2628-0721",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 79,
+    "name": "Parroquia Nuestra Señora De La Merced",
+    "city": "Mercedes Umaña",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "phone": "+503 2624-7984",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 80,
+    "name": "Parroquia San Antonio De Padua",
+    "city": "Estanzuelas",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "address": "Casa Parroquial, Calle principal de Estanzuelas",
+    "phone": "+503 2627-4108",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 81,
+    "name": "Parroquia Nuestra Señora Santa Ana",
+    "city": "Nueva Granada",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "phone": "+503 2628-2328",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 82,
+    "name": "Parroquia Inmaculada Concepción",
+    "city": "Concepción Batres",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Este",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "address": "Barrio La Parroquia, Calle Francisco Avendaño",
+    "phone": "+503 2627-0207",
+    "social_urls": [
+      "https://www.facebook.com/share/1Acqf9zHrt/?mibextid=wwXIfr"
+    ],
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 83,
+    "name": "Parroquia San Benito De Palermo",
+    "city": "Ereguayquín",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Este",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "phone": "+503 2627-6023",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 84,
+    "name": "Parroquia Santa Elena",
+    "city": "Santa Elena",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Este",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "address": "5ª Avenida Sur, Barrio La Parroquia",
+    "phone": "+503 2663-4174",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 85,
+    "name": "Parroquia Nuestra Señora De Santa Ana",
+    "city": "Jucuarán",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Este",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "address": "Barrio El Centro",
+    "phone": "+503 2627-5036",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 86,
+    "name": "Parroquia San Lucas Evangelista",
+    "city": "Jucuarán",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Este",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "address": "Caserío El Carrizal",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 87,
+    "name": "Parroquia Santa Catarina",
+    "city": "Usulután",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Este",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 88,
+    "name": "Parroquia San Dionisio",
+    "city": "San Dionisio",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Este",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "address": "4ª Calle Oriente, Barrio La Parroquia",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 89,
+    "name": "Parroquia Nuestra Señora De Los Remedios",
+    "city": "Santa María",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Este",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "address": "Barrio La Parroquia",
+    "phone": "+503 2662-3081",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 90,
+    "name": "Parroquia Nuestra Señora De Guadalupe",
+    "city": "Usulután",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Este",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "address": "2º Pasaje No 62, Cantón El Molino",
+    "phone": "+503 2624-7616",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 91,
+    "name": "Parroquia San Francisco De Asis",
+    "city": "Usulután",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Este",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "address": "Final Calle Grimaldi, Barrio El Molino",
+    "phone": "+503 2624-2285",
+    "social_urls": [
+      "https://www.facebook.com/share/17W5WLdnVa/"
+    ],
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 92,
+    "name": "Parroquia Transito De Maria",
+    "city": "Jiquilisco",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Oeste",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "address": "2° Av. Sur Rubén Torres Córdova #1, Casa Parroquial",
+    "phone": "+503 2605-8236",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 93,
+    "name": "Parroquia Nuestra Señora De Fatima",
+    "city": "Puerto El Triunfo",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Oeste",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "phone": "+503 2633-7023",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 94,
+    "name": "Parroquia San Agustin",
+    "city": "San Agustín",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Oeste",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "phone": "+503 2628-1687",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 95,
+    "name": "Parroquia San Francisco Javier",
+    "city": "San Francisco Javier",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Oeste",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 96,
+    "name": "Parroquia San José",
+    "city": "Ozatlán",
+    "department": "Usulután",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "Usulután Este",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "address": "Cantón Las Trancas",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 97,
+    "name": "Parroquia San Oscar Arnulfo Romero. Obispo Y Martir",
+    "city": "Ciudad Barrios",
+    "department": "San Miguel",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "San Miguel Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "address": "Frente al Parque Municipal",
+    "phone": "+503 2665-9051",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 98,
+    "name": "Parroquia San Mateo Apostol",
+    "city": "Sesori",
+    "department": "San Miguel",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "San Miguel Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "phone": "+503 2682-0794",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 99,
+    "name": "Parroquia San Luis De La Reina",
+    "city": "San Luis de la Reina",
+    "department": "San Miguel",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "San Miguel Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 100,
+    "name": "Parroquia Nuestra Señora Santa Ana",
+    "city": "Chapeltique",
+    "department": "San Miguel",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "San Miguel Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "address": "Barrio Santa Lucía",
+    "phone": "+503 2680-1635",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 101,
+    "name": "Parroquia San Gerardo Mayela",
+    "city": "San Gerardo",
+    "department": "San Miguel",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "San Miguel Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "phone": "+503 2680-0023",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 102,
+    "name": "Parroquia San Juan Bautista",
+    "city": "Nuevo Edén de San Juan",
+    "department": "San Miguel",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "San Miguel Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 103,
+    "name": "Parroquia San Agustin Obispo",
+    "city": "Carolina",
+    "department": "San Miguel",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "San Miguel Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "address": "Barrio El Centro, Carolina",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 104,
+    "name": "Parroquia San Antonio De Padua",
+    "city": "San Antonio del Mosco",
+    "department": "San Miguel",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "San Miguel Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "phone": "+503 2681-2346",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 105,
+    "name": "Parroquia San Cristobal",
+    "city": "Ciudad Barrios",
+    "department": "San Miguel",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://diocesisdesantiagodemaria.com/directorio/",
+    "diocese": "Diócesis de Santiago de María",
+    "municipality": "San Miguel Norte",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "address": "Cantón San Cristóbal",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 106,
+    "name": "Iglesia El Calvario",
+    "city": "Ilobasco",
+    "department": "Cabañas",
+    "services": [],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://alcaldiailobasco.gob.sv/turismo/",
+    "diocese": "Diócesis de San Vicente",
+    "municipality": "Cabañas Oeste",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 107,
+    "name": "Oratorio Divina Misericordia",
+    "city": "Sonzacate",
+    "department": "Sonsonate",
+    "services": [
+      {
+        "kind": "adoracion",
+        "description": "Exposición continua del Santísimo, las 24 horas.",
+        "source_url": "https://agapesv.com/micrositio-oratorio-divina-misericordia/",
+        "published_at": null,
+        "verified_at": "2026-12-16",
+        "open_24h": true,
+        "continuous_exposition": true,
+        "type": "exposicion_perpetua",
+        "location": "Km 63, carretera de San Salvador a Sonsonate.",
+        "restrictions": null,
+        "corroborating_url": "https://www.hotelagape.com.sv/pdf/reglamentointerno.pdf"
+      }
+    ],
+    "masses": [],
+    "schedule_status": "pending",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://agapesv.com/micrositio-oratorio-divina-misericordia/",
+    "diocese": "Diócesis de Sonsonate",
+    "municipality": "Sonsonate Centro",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16",
+    "phone": "+503 2429-8778",
+    "address": "Km 63, carretera de San Salvador a Sonsonate."
+  },
+  {
+    "id": 108,
+    "name": "Parroquia San Juan de la Cruz",
+    "city": "Nuevo Cuscatlán",
+    "department": "La Libertad",
+    "services": [
+      {
+        "kind": "misa",
+        "description": "Lunes · 07:00, 18:00",
+        "source_url": "https://parroquiasjc.org/",
+        "verified_at": "2026-12-16",
+        "days": "lunes",
+        "times": [
+          "07:00",
+          "18:00"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Martes · 07:00, 18:00",
+        "source_url": "https://parroquiasjc.org/",
+        "verified_at": "2026-12-16",
+        "days": "martes",
+        "times": [
+          "07:00",
+          "18:00"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Miércoles · 07:00, 18:00",
+        "source_url": "https://parroquiasjc.org/",
+        "verified_at": "2026-12-16",
+        "days": "miércoles",
+        "times": [
+          "07:00",
+          "18:00"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Viernes · 07:00, 18:00",
+        "source_url": "https://parroquiasjc.org/",
+        "verified_at": "2026-12-16",
+        "days": "viernes",
+        "times": [
+          "07:00",
+          "18:00"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Jueves · 07:00, 11:00, 18:00",
+        "source_url": "https://parroquiasjc.org/",
+        "verified_at": "2026-12-16",
+        "days": "jueves",
+        "times": [
+          "07:00",
+          "11:00",
+          "18:00"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Sábado · 07:00, 12:00, 18:00",
+        "source_url": "https://parroquiasjc.org/",
+        "verified_at": "2026-12-16",
+        "days": "sábado",
+        "times": [
+          "07:00",
+          "12:00",
+          "18:00"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Domingo · 07:00, 09:00, 11:00, 17:00, 19:00",
+        "source_url": "https://parroquiasjc.org/",
+        "verified_at": "2026-12-16",
+        "days": "domingo",
+        "times": [
+          "07:00",
+          "09:00",
+          "11:00",
+          "17:00",
+          "19:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Jueves · 07:00, 18:00 (durante las misas; también por cita)",
+        "source_url": "https://parroquiasjc.org/",
+        "verified_at": "2026-12-16",
+        "days": "jueves",
+        "times": [
+          "07:00",
+          "18:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Sábado · 12:00, 18:00 (durante las misas; también por cita)",
+        "source_url": "https://parroquiasjc.org/",
+        "verified_at": "2026-12-16",
+        "days": "sábado",
+        "times": [
+          "12:00",
+          "18:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Domingo · 07:00, 09:00, 11:00, 17:00, 19:00 (durante las misas; también por cita)",
+        "source_url": "https://parroquiasjc.org/",
+        "verified_at": "2026-12-16",
+        "days": "domingo",
+        "times": [
+          "07:00",
+          "09:00",
+          "11:00",
+          "17:00",
+          "19:00"
+        ]
+      },
+      {
+        "kind": "apertura",
+        "description": "Lunes a viernes 06:00–21:00. Sábado desde las 06:00 hasta después de la misa vespertina. Domingo 06:00–20:30.",
+        "verified_at": "2026-12-16",
+        "source_url": "https://parroquiasjc.org/"
+      },
+      {
+        "kind": "capilla",
+        "description": "Capilla abierta todos los días desde las 06:00. Cierra de lunes a viernes a las 21:00, sábado después de la misa vespertina y domingo a las 20:30.",
+        "source_url": "https://parroquiasjc.org/",
+        "published_at": null,
+        "verified_at": "2026-12-16",
+        "open_24h": false,
+        "continuous_exposition": null,
+        "type": "capilla_del_santisimo",
+        "location": "En el recinto del templo.",
+        "restrictions": null,
+        "corroborating_url": null
+      }
+    ],
+    "masses": [
+      {
+        "days": "lunes",
+        "times": [
+          "07:00",
+          "18:00"
+        ]
+      },
+      {
+        "days": "martes",
+        "times": [
+          "07:00",
+          "18:00"
+        ]
+      },
+      {
+        "days": "miércoles",
+        "times": [
+          "07:00",
+          "18:00"
+        ]
+      },
+      {
+        "days": "viernes",
+        "times": [
+          "07:00",
+          "18:00"
+        ]
+      },
+      {
+        "days": "jueves",
+        "times": [
+          "07:00",
+          "11:00",
+          "18:00"
+        ]
+      },
+      {
+        "days": "sábado",
+        "times": [
+          "07:00",
+          "12:00",
+          "18:00"
+        ]
+      },
+      {
+        "days": "domingo",
+        "times": [
+          "07:00",
+          "09:00",
+          "11:00",
+          "17:00",
+          "19:00"
+        ]
+      }
+    ],
+    "schedule_status": "documented",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://parroquiasjc.org/",
+    "diocese": "Arquidiócesis de San Salvador",
+    "municipality": "La Libertad Este",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16",
+    "website": "https://parroquiasjc.org/",
+    "phone": "+503 2242-7582",
+    "latitude": 13.64368,
+    "longitude": -89.2807286,
+    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=13.64368,-89.2807286"
+  },
+  {
+    "id": 109,
+    "name": "Capilla de Lomas de San Francisco",
+    "city": "Antiguo Cuscatlán",
+    "department": "La Libertad",
+    "services": [
+      {
+        "kind": "misa",
+        "description": "Jueves · 19:00",
+        "source_url": "https://heraldos.sv/horarios-de-la-santa-misa/",
+        "verified_at": "2026-12-16",
+        "days": "jueves",
+        "times": [
+          "19:00"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Sábado · 19:00",
+        "source_url": "https://heraldos.sv/horarios-de-la-santa-misa/",
+        "verified_at": "2026-12-16",
+        "days": "sábado",
+        "times": [
+          "19:00"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Domingo · 19:00",
+        "source_url": "https://heraldos.sv/horarios-de-la-santa-misa/",
+        "verified_at": "2026-12-16",
+        "days": "domingo",
+        "times": [
+          "19:00"
+        ]
+      },
+      {
+        "kind": "adoracion",
+        "description": "Jueves 17:30. Hora de finalización pendiente de confirmar.",
+        "source_url": "https://heraldos.sv/horarios-de-la-santa-misa/",
+        "published_at": null,
+        "verified_at": "2026-12-16",
+        "open_24h": null,
+        "continuous_exposition": null,
+        "type": "adoracion_programada",
+        "location": "Calle 2, casa 33, Lomas de San Francisco.",
+        "restrictions": null,
+        "corroborating_url": null
+      }
+    ],
+    "masses": [
+      {
+        "days": "jueves",
+        "times": [
+          "19:00"
+        ]
+      },
+      {
+        "days": "sábado",
+        "times": [
+          "19:00"
+        ]
+      },
+      {
+        "days": "domingo",
+        "times": [
+          "19:00"
+        ]
+      }
+    ],
+    "schedule_status": "documented",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://heraldos.sv/horarios-de-la-santa-misa/",
+    "diocese": "Arquidiócesis de San Salvador",
+    "municipality": "La Libertad Este",
+    "municipality_source_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/5576",
+    "verified_at": "2026-12-16",
+    "website": "https://heraldos.sv/horarios-de-la-santa-misa/",
+    "phone": "+503 2121-9292",
+    "address": "Calle 2, casa 33, Lomas de San Francisco."
+  },
+  {
+    "id": 110,
+    "name": "Parroquia San Benito",
+    "city": "San Salvador",
+    "department": "San Salvador",
+    "services": [
+      {
+        "kind": "misa",
+        "description": "Lunes · 07:00, 17:30",
+        "source_url": "https://sanbenitoelsalvador.org/",
+        "verified_at": "2026-12-16",
+        "days": "lunes",
+        "times": [
+          "07:00",
+          "17:30"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Martes · 07:00, 17:30",
+        "source_url": "https://sanbenitoelsalvador.org/",
+        "verified_at": "2026-12-16",
+        "days": "martes",
+        "times": [
+          "07:00",
+          "17:30"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Miércoles · 07:00, 17:30",
+        "source_url": "https://sanbenitoelsalvador.org/",
+        "verified_at": "2026-12-16",
+        "days": "miércoles",
+        "times": [
+          "07:00",
+          "17:30"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Jueves · 07:00, 12:00, 17:30",
+        "source_url": "https://sanbenitoelsalvador.org/",
+        "verified_at": "2026-12-16",
+        "days": "jueves",
+        "times": [
+          "07:00",
+          "12:00",
+          "17:30"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Viernes · 07:00, 17:30",
+        "source_url": "https://sanbenitoelsalvador.org/",
+        "verified_at": "2026-12-16",
+        "days": "viernes",
+        "times": [
+          "07:00",
+          "17:30"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Sábado · 07:00, 18:00",
+        "source_url": "https://sanbenitoelsalvador.org/",
+        "verified_at": "2026-12-16",
+        "days": "sábado",
+        "times": [
+          "07:00",
+          "18:00"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Domingo · 08:00, 10:00, 12:00, 16:00, 18:00, 19:30",
+        "source_url": "https://sanbenitoelsalvador.org/",
+        "verified_at": "2026-12-16",
+        "days": "domingo",
+        "times": [
+          "08:00",
+          "10:00",
+          "12:00",
+          "16:00",
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Lunes · 07:30",
+        "source_url": "https://sanbenitoelsalvador.org/",
+        "verified_at": "2026-12-16",
+        "days": "lunes",
+        "times": [
+          "07:30"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Miércoles · 07:30, 18:00",
+        "source_url": "https://sanbenitoelsalvador.org/",
+        "verified_at": "2026-12-16",
+        "days": "miércoles",
+        "times": [
+          "07:30",
+          "18:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Viernes · 07:30, 18:00",
+        "source_url": "https://sanbenitoelsalvador.org/",
+        "verified_at": "2026-12-16",
+        "days": "viernes",
+        "times": [
+          "07:30",
+          "18:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Sábado · 18:00",
+        "source_url": "https://sanbenitoelsalvador.org/",
+        "verified_at": "2026-12-16",
+        "days": "sábado",
+        "times": [
+          "18:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Domingo · 12:00, 18:00, 19:30",
+        "source_url": "https://sanbenitoelsalvador.org/",
+        "verified_at": "2026-12-16",
+        "days": "domingo",
+        "times": [
+          "12:00",
+          "18:00",
+          "19:30"
+        ]
+      }
+    ],
+    "masses": [
+      {
+        "days": "lunes",
+        "times": [
+          "07:00",
+          "17:30"
+        ]
+      },
+      {
+        "days": "martes",
+        "times": [
+          "07:00",
+          "17:30"
+        ]
+      },
+      {
+        "days": "miércoles",
+        "times": [
+          "07:00",
+          "17:30"
+        ]
+      },
+      {
+        "days": "jueves",
+        "times": [
+          "07:00",
+          "12:00",
+          "17:30"
+        ]
+      },
+      {
+        "days": "viernes",
+        "times": [
+          "07:00",
+          "17:30"
+        ]
+      },
+      {
+        "days": "sábado",
+        "times": [
+          "07:00",
+          "18:00"
+        ]
+      },
+      {
+        "days": "domingo",
+        "times": [
+          "08:00",
+          "10:00",
+          "12:00",
+          "16:00",
+          "18:00",
+          "19:30"
+        ]
+      }
+    ],
+    "schedule_status": "documented",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://sanbenitoelsalvador.org/",
+    "verified_at": "2026-12-16",
+    "website": "https://sanbenitoelsalvador.org/"
+  },
+  {
+    "id": 111,
+    "name": "Parroquia Jesucristo Liberador",
+    "city": "Antiguo Cuscatlán",
+    "department": "La Libertad",
+    "services": [
+      {
+        "kind": "misa",
+        "description": "Lunes · 12:00",
+        "source_url": "https://uca.edu.sv/pastoral-universitaria/area/eucaristias-ordinarias-y-martiriales/",
+        "verified_at": "2026-12-16",
+        "days": "lunes",
+        "times": [
+          "12:00"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Miércoles · 12:00",
+        "source_url": "https://uca.edu.sv/pastoral-universitaria/area/eucaristias-ordinarias-y-martiriales/",
+        "verified_at": "2026-12-16",
+        "days": "miércoles",
+        "times": [
+          "12:00"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Viernes · 12:00",
+        "source_url": "https://uca.edu.sv/pastoral-universitaria/area/eucaristias-ordinarias-y-martiriales/",
+        "verified_at": "2026-12-16",
+        "days": "viernes",
+        "times": [
+          "12:00"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Sábado · 17:00",
+        "source_url": "https://uca.edu.sv/pastoral-universitaria/area/eucaristias-ordinarias-y-martiriales/",
+        "verified_at": "2026-12-16",
+        "days": "sábado",
+        "times": [
+          "17:00"
+        ]
+      }
+    ],
+    "masses": [
+      {
+        "days": "lunes",
+        "times": [
+          "12:00"
+        ]
+      },
+      {
+        "days": "miércoles",
+        "times": [
+          "12:00"
+        ]
+      },
+      {
+        "days": "viernes",
+        "times": [
+          "12:00"
+        ]
+      },
+      {
+        "days": "sábado",
+        "times": [
+          "17:00"
+        ]
+      }
+    ],
+    "schedule_status": "documented",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://uca.edu.sv/pastoral-universitaria/area/eucaristias-ordinarias-y-martiriales/",
+    "verified_at": "2026-12-16",
+    "website": "https://uca.edu.sv/pastoral-universitaria/area/eucaristias-ordinarias-y-martiriales/"
+  },
+  {
+    "id": 112,
+    "name": "Iglesia Virgen de Fátima y San Pablo Apóstol",
+    "city": "Apopa",
+    "department": "San Salvador",
+    "services": [
+      {
+        "kind": "misa",
+        "description": "Domingo · 09:00, 11:00, 17:00",
+        "source_url": "https://heraldos.sv/horarios-de-la-santa-misa/",
+        "verified_at": "2026-12-16",
+        "days": "domingo",
+        "times": [
+          "09:00",
+          "11:00",
+          "17:00"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Primer sábado del mes 10:00.",
+        "verified_at": "2026-12-16",
+        "source_url": "https://heraldos.sv/horarios-de-la-santa-misa/",
+        "days": "sábado",
+        "times": [
+          "10:00"
+        ],
+        "week_of_month": 1
+      }
+    ],
+    "masses": [
+      {
+        "days": "domingo",
+        "times": [
+          "09:00",
+          "11:00",
+          "17:00"
+        ]
+      }
+    ],
+    "schedule_status": "documented",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://heraldos.sv/horarios-de-la-santa-misa/",
+    "verified_at": "2026-12-16",
+    "website": "https://heraldos.sv/horarios-de-la-santa-misa/"
+  },
+  {
+    "id": 113,
+    "name": "Parroquia San Marcos Evangelista",
+    "city": "San Marcos",
+    "department": "San Salvador",
+    "services": [
+      {
+        "kind": "misa",
+        "description": "Lunes · 06:00",
+        "source_url": "https://www.parroquiasanmarcos.org/",
+        "verified_at": "2026-12-16",
+        "days": "lunes",
+        "times": [
+          "06:00"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Martes · 06:00, 18:30",
+        "source_url": "https://www.parroquiasanmarcos.org/",
+        "verified_at": "2026-12-16",
+        "days": "martes",
+        "times": [
+          "06:00",
+          "18:30"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Miércoles · 06:00, 18:30",
+        "source_url": "https://www.parroquiasanmarcos.org/",
+        "verified_at": "2026-12-16",
+        "days": "miércoles",
+        "times": [
+          "06:00",
+          "18:30"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Jueves · 06:00, 18:30",
+        "source_url": "https://www.parroquiasanmarcos.org/",
+        "verified_at": "2026-12-16",
+        "days": "jueves",
+        "times": [
+          "06:00",
+          "18:30"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Viernes · 06:00, 18:30",
+        "source_url": "https://www.parroquiasanmarcos.org/",
+        "verified_at": "2026-12-16",
+        "days": "viernes",
+        "times": [
+          "06:00",
+          "18:30"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Sábado · 06:00, 16:00",
+        "source_url": "https://www.parroquiasanmarcos.org/",
+        "verified_at": "2026-12-16",
+        "days": "sábado",
+        "times": [
+          "06:00",
+          "16:00"
+        ]
+      },
+      {
+        "kind": "misa",
+        "description": "Domingo · 06:30, 08:30, 10:30, 16:00",
+        "source_url": "https://www.parroquiasanmarcos.org/",
+        "verified_at": "2026-12-16",
+        "days": "domingo",
+        "times": [
+          "06:30",
+          "08:30",
+          "10:30",
+          "16:00"
+        ]
+      },
+      {
+        "kind": "adoracion",
+        "description": "Capilla de adoración perpetua abierta todo el día. Agenda parroquial de los jueves: exposición 15:00 y Hora Santa 17:30.",
+        "source_url": "https://www.parroquiasanmarcos.org/",
+        "published_at": null,
+        "verified_at": "2026-12-16",
+        "open_24h": true,
+        "continuous_exposition": null,
+        "type": "adoracion_perpetua",
+        "location": "Calle 25 de Abril Oriente y final avenida Padre Mario Zanconato.",
+        "restrictions": null,
+        "corroborating_url": null
+      }
+    ],
+    "masses": [
+      {
+        "days": "lunes",
+        "times": [
+          "06:00"
+        ]
+      },
+      {
+        "days": "martes",
+        "times": [
+          "06:00",
+          "18:30"
+        ]
+      },
+      {
+        "days": "miércoles",
+        "times": [
+          "06:00",
+          "18:30"
+        ]
+      },
+      {
+        "days": "jueves",
+        "times": [
+          "06:00",
+          "18:30"
+        ]
+      },
+      {
+        "days": "viernes",
+        "times": [
+          "06:00",
+          "18:30"
+        ]
+      },
+      {
+        "days": "sábado",
+        "times": [
+          "06:00",
+          "16:00"
+        ]
+      },
+      {
+        "days": "domingo",
+        "times": [
+          "06:30",
+          "08:30",
+          "10:30",
+          "16:00"
+        ]
+      }
+    ],
+    "schedule_status": "documented",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://www.parroquiasanmarcos.org/",
+    "verified_at": "2026-12-16",
+    "website": "https://www.parroquiasanmarcos.org/",
+    "address": "Calle 25 de Abril Oriente y final avenida Padre Mario Zanconato.",
+    "municipality": "San Salvador Sur",
+    "phone": "+503 2220-0246"
+  },
+  {
+    "id": 114,
+    "name": "Capilla del Colegio Marista San Alfonso",
+    "city": "Mejicanos",
+    "department": "San Salvador",
+    "services": [
+      {
+        "kind": "misa",
+        "description": "Nochebuena, 24 de diciembre de 2026 a las 17:00 según el título del aviso. El calendario escolar marca todo el día; confirmar con el colegio.",
+        "source_url": "https://sanalfonso.edu.sv/home/events/misa-de-noche-buena-hora-500-p-m-en-capilla-del-colegio/",
+        "verified_at": "2026-12-16",
+        "valid_from": "2026-12-24",
+        "valid_until": "2026-12-24",
+        "days": "jueves",
+        "times": [
+          "17:00"
+        ]
+      }
+    ],
+    "masses": [],
+    "schedule_status": "documented",
+    "verified": false,
+    "chapel": false,
+    "source_url": "https://sanalfonso.edu.sv/home/events/misa-de-noche-buena-hora-500-p-m-en-capilla-del-colegio/",
+    "address": "Calle Principal, colonia Yanira",
+    "phone": "2272-0870",
+    "verified_at": "2026-12-16"
+  },
+  {
+    "id": 115,
+    "name": "Parroquia Nuestra Señora de los Ángeles",
+    "department": "Sonsonate",
+    "city": "Sonsonate",
+    "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+    "website": "https://parroquiaelangelsonsonate.org/horarios/",
+    "schedule_status": "documented",
+    "verified_at": "2026-12-16",
+    "masses": [
+      {
+        "days": "lunes",
+        "times": [
+          "06:00",
+          "18:00"
+        ]
+      },
+      {
+        "days": "martes",
+        "times": [
+          "06:00",
+          "18:00"
+        ]
+      },
+      {
+        "days": "miércoles",
+        "times": [
+          "06:00",
+          "18:00"
+        ]
+      },
+      {
+        "days": "jueves",
+        "times": [
+          "06:00",
+          "18:00"
+        ]
+      },
+      {
+        "days": "viernes",
+        "times": [
+          "06:00",
+          "15:00",
+          "18:00"
+        ]
+      },
+      {
+        "days": "domingo",
+        "times": [
+          "06:00",
+          "09:00",
+          "12:00",
+          "18:00"
+        ]
+      }
+    ],
+    "services": [
+      {
+        "kind": "misa",
+        "description": "Lunes · 06:00, 18:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "lunes",
+        "times": [
+          "06:00",
+          "18:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Lunes · 17:00–18:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "lunes"
+      },
+      {
+        "kind": "misa",
+        "description": "Martes · 06:00, 18:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "martes",
+        "times": [
+          "06:00",
+          "18:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Martes · 17:00–18:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "martes"
+      },
+      {
+        "kind": "misa",
+        "description": "Miércoles · 06:00, 18:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "miércoles",
+        "times": [
+          "06:00",
+          "18:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Miércoles · 17:00–18:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "miércoles"
+      },
+      {
+        "kind": "misa",
+        "description": "Jueves · 06:00, 18:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "jueves",
+        "times": [
+          "06:00",
+          "18:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Jueves · 17:00–18:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "jueves"
+      },
+      {
+        "kind": "misa",
+        "description": "Viernes · 06:00, 15:00, 18:00 (15:00, comunidad trinitaria).",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "viernes",
+        "times": [
+          "06:00",
+          "15:00",
+          "18:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Viernes · 17:00–18:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "viernes"
+      },
+      {
+        "kind": "confesion",
+        "description": "Sábado · 17:00–18:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "sábado"
+      },
+      {
+        "kind": "misa",
+        "description": "Domingo · 06:00, 09:00, 12:00, 18:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "domingo",
+        "times": [
+          "06:00",
+          "09:00",
+          "12:00",
+          "18:00"
+        ]
+      },
+      {
+        "kind": "confesion",
+        "description": "Domingo · 09:00 durante misa. La página también menciona 07:00 en confesiones, hora que falta en su lista de misas; confirmar antes de acudir.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16",
+        "days": "domingo"
+      },
+      {
+        "kind": "adoracion",
+        "description": "Capilla de adoración de 07:00 a 19:00; días de apertura pendientes de confirmar. Hora Santa los jueves a las 16:00.",
+        "source_url": "https://parroquiaelangelsonsonate.org/horarios/",
+        "verified_at": "2026-12-16"
+      }
+    ],
+    "diocese": "Diócesis de Sonsonate"
+  }
+]
