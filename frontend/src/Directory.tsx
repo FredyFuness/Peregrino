@@ -61,7 +61,7 @@ function ParishCard({p, services}: {p: Parish; services: Service[]}) {
       {(['misa','confesion','adoracion','capilla','apertura'] as const).map(kind => {
         const entries = services.filter(s => s.kind === kind);
         if (!entries.length) return ['misa','confesion'].includes(kind) ? <p key={kind}>{labels[kind]} · Horario pendiente de confirmar</p> : null;
-        return <details key={kind} ><summary>{labels[kind]} · Ver información</summary>
+        return <details key={kind} open={kind === 'misa'}><summary>{kind === 'misa' ? 'Horarios de misa' : labels[kind] + ' · Ver información'}</summary>
           {entries.map((s,index) => <p key={index}>{s.description}<br/>
             {s.valid_from || s.valid_until ? 'Temporal · ' + [s.valid_from,s.valid_until].filter(Boolean).join(' – ') + ' · ' : ''}
             <small>Verificado el {s.verified_at}{s.published_at && ' · Publicado el ' + s.published_at} · <a href={safeUrl(s.source_url)} target="_blank" rel="noreferrer">Fuente</a>{safeUrl(s.corroborating_url) && <> · <a href={s.corroborating_url} target="_blank" rel="noreferrer">Corroboración</a></>}</small></p>)}</details>;
@@ -106,7 +106,8 @@ export default function Directory() {
       if (!normalize([p.name,p.city,p.municipality,p.department,p.address].join(' ')).includes(normalize(value('q').trim()))) return false;
       if (!kind && !effectiveDay && !after) return true;
       return services.some(s=>(!kind || kind===s.kind) && (!effectiveDay || normalize(s.days||'')===normalize(effectiveDay)) && (!todayOnly || ((!s.valid_from || s.valid_from<=date) && (!s.week_of_month || Math.ceil(Number(date.slice(-2))/7)===s.week_of_month))) && (!after || s.times?.some(t=>t>=after)));
-    });
+    })
+    .sort((a, b) => Number(b.services.some(s => s.kind === 'misa')) - Number(a.services.some(s => s.kind === 'misa')));
   return <section className="section directory"><span className="eyebrow">DIRECTORIO</span><h1>Encuentra tu iglesia</h1>
     <form className="searchbar" onSubmit={e=>e.preventDefault()}><Search size={19}/><input aria-label="Buscar en el directorio" placeholder="Nombre, municipio o departamento" value={value('q')} onChange={e=>update({q:e.target.value})} maxLength={120}/><button>Buscar</button></form>
     <div className="directory-filters">
