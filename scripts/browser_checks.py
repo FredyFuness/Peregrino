@@ -59,6 +59,10 @@ def test_browser(engine, name, base, evidence):
                 expect(page.locator('.festive-scene path[fill="#ffd48a"]')).to_have_count(count)
             if width == 390:
                 page.screenshot(path=str(evidence / (name+"-adviento.png")))
+            page.goto(base+"/iglesias")
+            first_card = page.locator("article.result").first
+            expect(first_card.get_by_text("Horarios de misa", exact=True)).to_be_visible()
+            expect(first_card.locator("details[open] p").first).to_be_visible()
             page.goto(base+"/iglesias?tipo=confesion")
             expect(page.get_by_role("heading", name="Parroquia San Benito")).to_be_visible()
             expect(page.get_by_role("heading", name="Parroquia San Juan de la Cruz")).to_be_visible()
